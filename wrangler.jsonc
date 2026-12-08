@@ -1,0 +1,13 @@
+{
+  "name": "indrava-quickstart",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Every day at 09:00 UTC. Cron syntax: https://developers.cloudflare.com/workers/configuration/cron-triggers/
+  "triggers": { "crons": ["0 9 * * *"] },
+  "vars": {
+    // Find the id with: GET /channels (or `curl` the list from indrava-quickstart-curl)
+    "CHANNEL_ID": "REPLACE_WITH_A_CHANNEL_ID",
+    "POST_TEXT": "Good morning from a scheduled Worker."
+  }
+  // Secret, not a var: wrangler secret put INDRAVA_API_KEY
+}
